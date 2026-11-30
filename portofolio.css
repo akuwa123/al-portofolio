@@ -1,0 +1,112 @@
+body {
+    background-color: #00bcbc;
+    margin: 0;
+}
+
+hr {
+    width: 80%;
+    margin: auto;
+    border: none;
+    border-top: 2px solid black;
+}
+
+/* HOME */
+#home {
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    padding: 10px 20px;
+    border: 2px solid black;
+    border-radius: 8px;
+    display: flex;
+}
+
+/* ABOUT ME */
+#about-me {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 50px 0;
+    min-height: 100vh;
+}
+
+.about-text {
+    width: 40%;
+}
+
+.about-text h2 {
+    font-size: 40px;
+}
+
+.about-text p {
+    font-size: 20px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.about-image {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.about-image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* skills */
+#skills {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 50px 0;
+    min-height: 100vh;
+}
+
+/* PROJECTS */
+#project {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 50px 0;
+    min-height: 100vh;
+}
+
+/* CONTACT ME */
+#contact{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 50px 0;
+    min-height: 100vh;
+} 
